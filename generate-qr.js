@@ -1,8 +1,8 @@
 // npm install qrcode-terminal first
 const qrcode = require('qrcode-terminal');
 
-const YOUR_RENDER_URL = 'https://your-app-name.onrender.com/download';
+const RENDER_URL = 'https://puff-proof-server.onrender.com';
 
 console.log('\n📱 Scan to download APK:\n');
-qrcode.generate(YOUR_RENDER_URL, { small: true });
-console.log(`\n🔗 URL: ${YOUR_RENDER_URL}\n`);
+qrcode.generate(RENDER_URL, { small: true });
+console.log(`\n🔗 URL: ${RENDER_URL}\n`);
